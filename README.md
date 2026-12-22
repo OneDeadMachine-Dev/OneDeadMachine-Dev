@@ -4,7 +4,7 @@ I’m **Gennady**, a software developer from Belarus working in healthcare IT. I
 
 I’m learning Greek and planning a move to Greece.
 
-**[HeliosRad case study](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md)** · [Play Amberwild](https://carnivorusmp.space/) · [Devlogs on YouTube](https://www.youtube.com/@onedeadmachine)
+**[HeliosRad case study](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md)** · [Play Amberwild](https://carnivorusmp.space/) · [Play Evolution](https://evolution-game.ru/) · [Devlogs on YouTube](https://www.youtube.com/@onedeadmachine)
 
 ## Medical software
 
@@ -26,9 +26,21 @@ I’m rebuilding a DOS reporting application as an offline desktop tool. The cha
 
 ## Games
 
-**[Amberwild](https://carnivorusmp.space/)** is my co-op sandbox about beetles digging through a shared underground world. I build the Unity client and the Node.js server that keeps tunnels and buildings in sync across players.
+### Amberwild
 
-I’m also rebuilding **Evolution: Code of Life** with Godot and .NET. My most personal project is **Battle Tanks Remastered**. My sister and I played the original growing up, and I wanted us to be able to play it again on modern Macs.
+In this co-op sandbox, you play as a beetle digging tunnels and building a colony with other players. I build the Unity client and the Node.js server that keeps the underground world in sync.
+
+**[Play in browser](https://carnivorusmp.space/)** · [Screenshots](https://carnivorusmp.space/?online#showcase) · [VK community](https://vk.ru/amberwild)
+
+### Evolution: Code of Life
+
+You start as a microbe, grow new organs and fight for survival in a shared lake. I’m rebuilding the game with a Godot client and a .NET server that handles combat and saves each creature’s progress.
+
+**[Play in browser](https://evolution-game.ru/account.html)** · [Play on VK](https://vk.ru/app54640687) · [Screenshots](https://evolution-game.ru/#showcase) · [VK community & FAQ](https://vk.ru/code_of_life_game)
+
+### Battle Tanks Remastered
+
+My sister and I grew up playing the original Battle Tanks. I wanted us to be able to play it again, so I ported it to Apple Silicon and the browser.
 
 ## Public code
 
