@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="252" viewBox="0 0 1120 252" role="img" aria-labelledby="name description">
+  <title id="name">Gennady Prigodsky · OneDeadMachine</title>
+  <desc id="description">Medical software and game development. A pixel art village on an Aegean island at dusk.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#13284e"/><stop offset=".38" stop-color="#395387"/>
+      <stop offset=".65" stop-color="#ad758e"/><stop offset=".79" stop-color="#fba77b"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#347599"/><stop offset="1" stop-color="#0b2949"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#071829"/><stop offset=".32" stop-color="#0b2038"/>
+      <stop offset=".48" stop-color="#0b2038" stop-opacity=".97"/>
+      <stop offset=".69" stop-color="#102745" stop-opacity=".3"/>
+      <stop offset=".85" stop-color="#102745" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1120" height="252" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="252" fill="url(#sky)"/>
+    <g shape-rendering="crispEdges">
+      <g fill="#c6eff6">
+        <path d="M624 35h3v3h-3zM683 77h3v3h-3zM735 35h4v4h-4zM881 52h3v3h-3zM1062 23h3v3h-3zM1095 65h3v3h-3zM854 17h2v2h-2z"/>
+        <path d="M798 56h3v4h4v3h-4v4h-3v-4h-4v-3h4zM951 26h3v5h5v3h-5v5h-3v-5h-5v-3h5z"/>
+      </g>
+      <path fill="#d98f96" d="M610 138h68v-6h36v-4h44v5h26v5h34v4H610zM853 96h33v-5h61v5h14v4H853z"/>
+      <path fill="#ffc185" d="M800 104h28v4h10v4h8v8h6v8h4v12h4v21h-4v10h-6v8h-6v7h-60v-7h-6v-8h-6v-10h-4v-21h4v-12h4v-8h6v-8h8v-4h10z"/>
+      <path fill="#fff0b4" d="M800 108h28v4h10v5h6v6h5v9h4v12h3v9h-84v-9h3v-12h4v-9h5v-6h6v-5h10zM773 157h82v6h-82zM778 167h72v5h-72zM784 176h60v4h-60z"/>
+      <path fill="#865e83" d="M500 143h113v6h39v7h23v8h46v6h17v6h23v7h27v5h83v-7h38v-11h43v23H500z"/>
+      <path fill="#484c7a" d="M514 142h74v9h20v7h37v9h15v6h44v5h19v7h26v7H514z"/>
+      <path fill="url(#sea)" d="M0 192H1120V252H0z"/>
+      <path fill="#7faac3" d="M541 192h345v3H541zM618 203h60v2h-60zM709 201h26v3h-26zM668 219h36v3h-36zM724 213h31v3h-31zM879 228h32v3h-32zM623 238h39v2h-39zM748 233h21v2h-21z"/>
+      <path fill="#ffb584" d="M769 192h84v4h-84zM794 199h49v3h-49zM772 203h24v3h-24zM812 207h40v3h-40zM798 213h30v4h-30zM840 218h16v3h-16zM783 221h26v3h-26zM810 230h20v3h-20zM789 238h18v2h-18z"/>
+      <path fill="#18375b" d="M842 200v-6h24v-7h15v-8h26v-16h24v-11h24v-15h36v-10h58v-11h71v136h-77v-7h-26v-11h-15v-7h-15v-6h-34v-8h-35v-8h-47v-5z"/>
+      <path fill="#245678" d="M867 190h29v-7h38v-9h31v-13h26v-14h26v10h-9v12h-26v15h-31v7h-33v5h-51z"/>
+      <!-- Whitewashed houses and blue roofs -->
+      <path fill="#f3d9ba" d="M898 167h32v19h-32zM937 143h41v27h-41zM958 116h32v29h-32zM1016 105h38v31h-38zM1042 82h39v37h-39zM1080 114h44v22h-44z"/>
+      <path fill="#948eb1" d="M920 167h10v19h-10zM962 143h16v27h-16zM979 116h11v28h-11zM1034 105h12v31h-12zM1064 82h17v33h-17z"/>
+      <path fill="#30649a" d="M895 163h38v5h-38zM934 139h45v5h-45zM956 112h36v5h-36zM1015 101h42v5h-42zM1039 77h45v6h-45zM1079 110h42v5h-42z"/>
+      <path fill="#364569" d="M904 174h5v8h-5zM949 152h7v18h-7zM966 126h5v9h-5zM1048 90h6v10h-6zM1022 114h6v13h-6z"/>
+      <path fill="#ffbc62" d="M916 174h5v7h-5zM940 151h5v7h-5zM968 151h5v8h-5zM1070 91h5v8h-5zM1092 120h6v8h-6z"/>
+      <path fill="#fff1d2" d="M979 103h45v52h-45zM985 87h32v25h-32z"/>
+      <path fill="#8d94bb" d="M1009 103h15v52h-15zM1005 87h12v18h-12z"/>
+      <path fill="#197faf" d="M982 89V78h4v-7h6v-4h16v4h6v7h4v11z"/>
+      <path fill="#36b6cf" d="M985 84v-6h4v-7h6v-4h6v5h-5v6h-4v6z"/>
+      <path fill="#fff0bf" d="M998 54h4v13h-4zM994 58h12v3h-12z"/>
+      <path fill="#274466" d="M991 155v-21h3v-4h8v4h3v21zM990 96h5v7h-5zM1014 116h5v9h-5z"/>
+      <path fill="#132f4d" d="M890 209v-6h42v-9h34v-15h26v-10h15v-12h47v-14h13v-10h53v119h-77v-7h-27v-11h-17v-6h-46v-11h-42v-8z"/>
+      <path fill="#092238" d="M923 213h43v-7h19v-9h13v-8h25v-13h13v-10h37v-9h22v-8h25v103H978v-7h-18v-11h-23v-13h-14z"/>
+      <path fill="#0b3346" d="M1036 182v-43h4v-17h4v-10h4v10h4v17h4v43zM1085 154v-37h4V91h4V71h4v20h4v26h4v37zM879 193v-23h4v-13h4v-9h3v9h4v13h3v23z"/>
+      <path fill="#2b776f" d="M938 218v-7h8v-6h12v5h8v8zM979 201v-8h7v-7h8v-6h10v5h8v9h-10v7zM1063 166v-8h7v-5h10v5h5v8zM1096 206v-6h9v-6h15v12z"/>
+      <path fill="#0b273d" d="M701 209h41v4h-5v4h-30v-4h-6zM721 171h3v39h-3z"/>
+      <path fill="#ffd7a3" d="M718 179v26h-19v-4h4v-5h4v-5h4v-6h4v-6zM727 186h3v6h4v6h3v7h-10z"/>
+    </g>
+    <rect width="1120" height="252" fill="url(#night)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="54" y="71" font-size="17" font-weight="bold" letter-spacing="3.5" fill="#6fe0cc">ONEDEADMACHINE</text>
+      <text x="51" y="140" font-size="59" font-weight="bold" letter-spacing="-2" fill="#f5f8ff">Gennady Prigodsky</text>
+      <text x="54" y="190" font-size="26" fill="#c6d9e7">Medical software &amp; game development</text>
+    </g>
+  </g>
+</svg>

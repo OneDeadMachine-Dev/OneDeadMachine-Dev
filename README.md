@@ -1,34 +1,42 @@
-# Gennady Prigodsky (OneDeadMachine)
+![Gennady Prigodsky · OneDeadMachine · Medical software and game development](assets/island.svg)
 
-Solo developer from Belarus (currently learning Greek, planning to move to Greece). I work in healthcare IT and spend most of my free time building multiplayer games, porting older titles, and writing practical desktop utilities.
+I’m **Gennady**, a software developer from Belarus working in healthcare IT. I’m building tools for medical imaging and hospital reporting. Outside work, I make multiplayer games and port old favourites to modern hardware.
 
-**Main stack:** C# (.NET 8/10, Unity 6, WPF), C/C++, TypeScript (Node.js, Socket.IO), Python (Qt, SQLite), PostgreSQL, Godot 4.
+I’m learning Greek and planning a move to Greece.
 
----
+**[HeliosRad case study](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md)** · [Play Amberwild](https://carnivorusmp.space/) · [Devlogs on YouTube](https://www.youtube.com/@onedeadmachine)
 
-## Active Projects (Private Source)
+## Medical software
 
-- **[Amberwild](https://carnivorusmp.space/)** (live v0.8.5, WebGL / Windows / macOS)
-  Co-op underground sandbox where you play as a beetle in a shared, regenerating world. Built with Unity 6, an authoritative Node.js + Socket.IO + PostgreSQL server, server-side water/resin/lava hydraulics, 11 biomes, and Blender Cycles 3D PBR creatures.
-- **Evolution: Code of Life** (`evolution-reborn`)
-  Revival of a classic 2012–2017 VK multiplayer game. Godot 4 client with an authoritative .NET 10 + PostgreSQL backend.
-- **MODEL — Healthcare Statistics Migration** (`Statistics-MODEL`)
-  Reverse-engineered a legacy DOS hospital statistics system and rewrote it as an offline desktop app (Python, Qt, SQLite) with CP866 DBF import, conflict resolution, audit logging, and deterministic CI-verified PDF/Excel reports.
+### [HeliosRad · Island Clinic](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md)
 
----
+I’m building a browser-based radiology workstation for small imaging centres that rely on remote readers. My focus is what happens when the connection fails during a review.
 
-## Selected Open-Source Repositories
+In a simulated shift, I cut the image feed for **90 seconds**. The current CT stayed on screen. When the connection returned, the viewer fetched only the missing images from the previous scan.
 
-| Repository | Stack | What it does |
+*Private prototype · Synthetic data only · Clinical validation pending*
+
+`TypeScript` `React` `Node.js` `PostgreSQL` `DICOMweb` `HL7 FHIR`
+
+### MODEL · Hospital statistics
+
+I’m rebuilding a DOS reporting application as an offline desktop tool. The challenge is preserving the hospital’s calculation rules, importing historical DBF files and making conflicting records easy for staff to review.
+
+`Python` `Qt` `SQLite`
+
+## Games
+
+**[Amberwild](https://carnivorusmp.space/)** is my co-op sandbox about beetles digging through a shared underground world. I build the Unity client and the Node.js server that keeps tunnels and buildings in sync across players.
+
+I’m also rebuilding **Evolution: Code of Life** with Godot and .NET. My most personal project is **Battle Tanks Remastered**. My sister and I played the original growing up, and I wanted us to be able to play it again on modern Macs.
+
+## Public code
+
+| Project | What to look at | Built with |
 | --- | --- | --- |
-| [btanks-remastered](https://github.com/OneDeadMachine-Dev/btanks-remastered) | C, SDL3, WebAssembly | Port of the classic *Battle Tanks* to modern macOS (Apple Silicon / Xcode 16) and the browser. |
-| [W-FIX](https://github.com/OneDeadMachine-Dev/W-FIX) | C#, .NET 8, WPF | Single-file portable Windows printer troubleshooter (spooler, `0x0000011b`, `0x00000709`, IPP, Remote & Pair Repair Wizard). |
-| [ADloader](https://github.com/OneDeadMachine-Dev/ADloader) | C#, .NET 8, WPF | Portable Windows utility for joining PCs to Active Directory domains with preflight checks and logging. |
-| [RTXDarwin](https://github.com/OneDeadMachine-Dev/RTXDarwin) | Python, C | Experimental safe hardware-probe research for NVIDIA RTX 3060 on macOS. |
+| [Battle Tanks Remastered](https://github.com/OneDeadMachine-Dev/btanks-remastered/blob/main/README.en.md) | Modern rendering and a WebAssembly port of a classic 2D game | C, SDL3, WebGL |
+| [W-Fix](https://github.com/OneDeadMachine-Dev/W-FIX/blob/main/README.en.md) | Portable diagnostics and repair for Windows printers | C#, .NET, WPF |
+| [ADloader](https://github.com/OneDeadMachine-Dev/ADloader/blob/master/README.en.md) | Preflight checks and logging for joining PCs to Active Directory | C#, .NET, WPF |
+| [RTXDarwin](https://github.com/OneDeadMachine-Dev/RTXDarwin) | Experimental GPU hardware detection on macOS | Python, C |
 
----
-
-## Links
-
-- Play Amberwild: [carnivorusmp.space](https://carnivorusmp.space/)
-- Devlogs & trailers: [YouTube (@onedeadmachine)](https://www.youtube.com/@onedeadmachine)
+I’d love to hear from teams working on **medical imaging, hospital software or legacy system migration**.
