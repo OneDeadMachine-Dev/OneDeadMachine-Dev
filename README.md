@@ -4,7 +4,7 @@ I’m **Gennady Prigodsky**, a software developer based in Belarus. I’ve spent
 
 I build software for medical imaging and hospital reporting. Outside work, I make multiplayer games and port old favourites to modern hardware. I’m learning Greek and planning a move to Greece.
 
-**[Portfolio](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/README.md)** · **[Ελληνικά](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/el.md)** · [Email me](mailto:vandettamachine@gmail.com) · [Play Amberwild](https://carnivorusmp.space/) · [Play Evolution](https://evolution-game.ru/)
+**[Portfolio](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/README.md)** · **[Ελληνικά](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/el.md)** · **[Русский](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/ru.md)** · [Email me](mailto:onedeadmachine@gmail.com) · [Play Amberwild](https://carnivorusmp.space/) · [Play Evolution](https://evolution-game.ru/)
 
 ## Medical software
 
@@ -55,6 +55,6 @@ My sister and I grew up playing the original Battle Tanks. I wanted us to be abl
 
 ## Contact
 
-I’d love to hear from teams working on **medical imaging, hospital software or legacy system migration**. The best way to reach me is **[vandettamachine@gmail.com](mailto:vandettamachine@gmail.com)**.
+I’d love to hear from teams working on **medical imaging, hospital software or legacy system migration**. The best way to reach me is **[onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)**.
 
 [Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [YouTube](https://www.youtube.com/@onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)

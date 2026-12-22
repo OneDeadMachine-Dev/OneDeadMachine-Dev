@@ -1,4 +1,4 @@
-**English** · [Ελληνικά](el.md)  |  [GitHub](https://github.com/OneDeadMachine-Dev)  |  [vandettamachine@gmail.com](mailto:vandettamachine@gmail.com)
+**English** · [Ελληνικά](el.md) · [Русский](ru.md)  |  [GitHub](https://github.com/OneDeadMachine-Dev)  |  [onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)
 
 # Gennady Prigodsky · Software developer
 
@@ -44,7 +44,7 @@ A handover stays pending until the next radiologist accepts it. For a critical f
 
 > Test version. Acceptance by the statistics team is pending.
 
-[Ask about MODEL](mailto:vandettamachine@gmail.com?subject=MODEL)
+[Ask about MODEL](mailto:onedeadmachine@gmail.com?subject=MODEL)
 
 ### Reading the old system
 
@@ -108,6 +108,6 @@ I work on the Godot client and a .NET server. The server resolves combat and sto
 
 ## Get in touch
 
-[vandettamachine@gmail.com](mailto:vandettamachine@gmail.com)
+[onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)
 
 [GitHub](https://github.com/OneDeadMachine-Dev) · [Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [YouTube](https://www.youtube.com/@onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)

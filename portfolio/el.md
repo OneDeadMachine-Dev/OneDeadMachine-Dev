@@ -1,4 +1,4 @@
-[English](README.md) · **Ελληνικά**  |  [GitHub](https://github.com/OneDeadMachine-Dev)  |  [vandettamachine@gmail.com](mailto:vandettamachine@gmail.com)
+[English](README.md) · **Ελληνικά** · [Русский](ru.md)  |  [GitHub](https://github.com/OneDeadMachine-Dev)  |  [onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)
 
 # Gennady Prigodsky · Προγραμματιστής
 
@@ -44,7 +44,7 @@
 
 > Δοκιμαστική έκδοση. Εκκρεμεί η αποδοχή από το τμήμα στατιστικής.
 
-[Επικοινωνία για το MODEL](mailto:vandettamachine@gmail.com?subject=MODEL)
+[Επικοινωνία για το MODEL](mailto:onedeadmachine@gmail.com?subject=MODEL)
 
 ### Κατανόηση του παλιού συστήματος
 
@@ -108,6 +108,6 @@
 
 ## Επικοινωνία
 
-[vandettamachine@gmail.com](mailto:vandettamachine@gmail.com)
+[onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)
 
 [GitHub](https://github.com/OneDeadMachine-Dev) · [Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [YouTube](https://www.youtube.com/@onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)

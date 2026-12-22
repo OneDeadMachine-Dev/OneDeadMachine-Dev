@@ -1,5 +1,6 @@
 @font-face{font-family:Inter;src:url(latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:Inter;src:url(greek.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0370-03FF}
+@font-face{font-family:Inter;src:url(cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 :root{color-scheme:dark;--bg:#08182c;--fg:#f2f6ff;--dim:#b7c8db;--mint:#79e3d3;--line:#25394f;--gold:#ffc787;--panel:#10243c}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
@@ -119,3 +120,6 @@ figcaption{font-size:14px;color:var(--dim);margin-top:10px}
 .tools article{border-top:1px solid #395169;padding-top:18px}
 .tools article a{border:0;padding:0}
 .foot nav{flex-wrap:wrap;row-gap:10px}
+:lang(ru) .intro h1{font-size:clamp(54px,5.55vw,88px);letter-spacing:-.05em}
+@media(max-width:800px){:lang(ru) .intro h1{font-size:clamp(41px,13.3vw,75px)}}
+@media(max-width:380px){.lang a,.lang span{padding:7px}.brand{gap:4px}.brand img{width:26px}}
