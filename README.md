@@ -1,10 +1,10 @@
 ![Gennady Prigodsky · OneDeadMachine · Medical software and game development](assets/island.svg)
 
-I’m **Gennady**, a software developer from Belarus working in healthcare IT. I’m building tools for medical imaging and hospital reporting. Outside work, I make multiplayer games and port old favourites to modern hardware.
+I’m **Gennady Prigodsky**, a software developer based in Belarus. I’ve spent **five years in hospital IT**. I started as an information security technician and have also administered Linux and Windows systems.
 
-I’m learning Greek and planning a move to Greece.
+I build software for medical imaging and hospital reporting. Outside work, I make multiplayer games and port old favourites to modern hardware. I’m learning Greek and planning a move to Greece.
 
-**[HeliosRad case study](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md)** · [Play Amberwild](https://carnivorusmp.space/) · [Play Evolution](https://evolution-game.ru/) · [Devlogs on YouTube](https://www.youtube.com/@onedeadmachine)
+**[Email me](mailto:vandettamachine@gmail.com)** · **[HeliosRad case study](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md)** · [Play Amberwild](https://carnivorusmp.space/) · [Play Evolution](https://evolution-game.ru/) · [Devlogs on YouTube](https://www.youtube.com/@onedeadmachine)
 
 ## Medical software
 
@@ -20,7 +20,9 @@ In a simulated shift, I cut the image feed for **90 seconds**. The current CT st
 
 ### MODEL · Hospital statistics
 
-I’m rebuilding a DOS reporting application as an offline desktop tool. The challenge is preserving the hospital’s calculation rules, importing historical DBF files and making conflicting records easy for staff to review.
+I reverse-engineered the calculation rules of a DOS reporting program to build an offline desktop replacement. MODEL imports historical DBF files and lets staff review conflicting records while preserving the original values.
+
+*Test version · Awaiting review by the statistics team*
 
 `Python` `Qt` `SQLite`
 
@@ -51,4 +53,8 @@ My sister and I grew up playing the original Battle Tanks. I wanted us to be abl
 | [ADloader](https://github.com/OneDeadMachine-Dev/ADloader/blob/master/README.en.md) | Preflight checks and logging for joining PCs to Active Directory | C#, .NET, WPF |
 | [RTXDarwin](https://github.com/OneDeadMachine-Dev/RTXDarwin) | Experimental GPU hardware detection on macOS | Python, C |
 
-I’d love to hear from teams working on **medical imaging, hospital software or legacy system migration**.
+## Contact
+
+I’d love to hear from teams working on **medical imaging, hospital software or legacy system migration**. The best way to reach me is **[vandettamachine@gmail.com](mailto:vandettamachine@gmail.com)**.
+
+[Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [YouTube](https://www.youtube.com/@onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)

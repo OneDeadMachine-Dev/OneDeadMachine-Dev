@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HeliosRad · Gennady Prigodsky</title>
+<meta name="description" content="A browser workstation for remote radiologists. I tested how it handles interrupted CT downloads, competing edits and shift changes.">
+<meta name="theme-color" content="#08182c">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="heliosrad.html">
+<link rel="alternate" hreflang="el" href="heliosrad-el.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav">
+<a href="index.html" class="brand"><img src="img/mark.svg" alt="" width="37" height="37">OneDeadMachine</a>
+<nav class="navlinks" aria-label="Main"><a href="index.html#work">Projects</a><a href="index.html#about">Experience</a><a href="index.html#games">Games</a><a href="index.html#contact">Contact</a><div class="lang"><span aria-current="true">EN</span><a lang="el" hreflang="el" href="heliosrad-el.html">ΕΛ</a></div></nav>
+</div></header>
+<main id="main">
+<article class="wrap article">
+<a class="out" href="index.html#work"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> All projects</a>
+<div class="meta">Medical imaging · Prototype</div>
+<h1>HeliosRad</h1>
+<p class="lead">A browser workstation for remote radiologists. I tested how it handles interrupted CT downloads, competing edits and shift changes.</p>
+<div class="tags"><span>TypeScript</span><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>DICOMweb</span><span>FHIR</span></div>
+<p class="notice">Engineering prototype using synthetic data. Clinical validation is pending. Do not use for diagnosis or patient care.</p>
+
+<figure><img src="img/helios.png" alt="Two synthetic CT studies side by side in HeliosRad" loading="eager"><figcaption>Synthetic CT comparison in the Greek interface.</figcaption></figure>
+<div class="body"><h2>A scan disappears mid-review</h2><p>I designed HeliosRad around a small imaging centre on a Greek island. A technologist sends the images to a remote radiologist. What should the doctor see if the connection fails while loading a previous scan?</p>
+<h2>What I changed</h2><p>An earlier version cleared the whole viewer if one download failed. I separated the loading state of each series. Verified images stay visible, incomplete series carry a warning and finalising a report stays blocked until the required images arrive. Changing users clears the image cache.</p>
+<h2>A 90-second outage</h2><p>I built a shift simulator using synthetic DICOM studies and a mock hospital system. During an accelerated eight-hour scenario, I interrupted image delivery for 90 real seconds. The current CT stayed on screen. All 88 objects requested on retry belonged to the earlier study.</p>
+<h2>Who takes responsibility?</h2><p>A handover stays pending until the next radiologist accepts it. For a critical finding, the workstation also tracks who received the call and whether the key information was read back. An HL7 acknowledgement alone leaves that task open.</p>
+</div>
+<div class="actions"><a class="btn primary" href="https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md">Case study on GitHub <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</article>
+</main>
+<footer class="wrap">
+<section class="block contact" id="contact">
+<h2>Get in touch</h2>
+<a class="email" href="mailto:vandettamachine@gmail.com">vandettamachine@gmail.com</a>
+<p>Email is the best way to reach me about healthcare software, backend development or modernising an existing system.</p>
+</section>
+<div class="foot"><span>© Gennady Prigodsky</span><nav aria-label="Social profiles"><a href="https://github.com/OneDeadMachine-Dev">GitHub</a><a href="https://www.facebook.com/gena.prigodskij">Facebook</a><a href="https://vk.ru/onedeadmachine">VK</a><a href="https://www.youtube.com/@onedeadmachine">YouTube</a><a href="https://www.instagram.com/lath.aris/">Instagram</a></nav></div>
+</footer></body></html>

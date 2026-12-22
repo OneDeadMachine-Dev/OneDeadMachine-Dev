@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HeliosRad · Gennady Prigodsky</title>
+<meta name="description" content="Σταθμός εργασίας για ακτινολόγους που εργάζονται εξ αποστάσεως. Δοκίμασα διακοπές στη λήψη εικόνων, ταυτόχρονες αλλαγές και παράδοση βάρδιας.">
+<meta name="theme-color" content="#08182c">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="heliosrad.html">
+<link rel="alternate" hreflang="el" href="heliosrad-el.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+<header><div class="wrap nav">
+<a href="index-el.html" class="brand"><img src="img/mark.svg" alt="" width="37" height="37">OneDeadMachine</a>
+<nav class="navlinks" aria-label="Κεντρικό μενού"><a href="index-el.html#work">Έργα</a><a href="index-el.html#about">Εμπειρία</a><a href="index-el.html#games">Παιχνίδια</a><a href="index-el.html#contact">Επικοινωνία</a><div class="lang"><a lang="en" hreflang="en" href="heliosrad.html">EN</a><span lang="el" aria-current="true">ΕΛ</span></div></nav>
+</div></header>
+<main id="main">
+<article class="wrap article">
+<a class="out" href="index-el.html#work"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Όλα τα έργα</a>
+<div class="meta">Ιατρική απεικόνιση · Πρωτότυπο</div>
+<h1>HeliosRad</h1>
+<p class="lead">Σταθμός εργασίας για ακτινολόγους που εργάζονται εξ αποστάσεως. Δοκίμασα διακοπές στη λήψη εικόνων, ταυτόχρονες αλλαγές και παράδοση βάρδιας.</p>
+<div class="tags"><span>TypeScript</span><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>DICOMweb</span><span>FHIR</span></div>
+<p class="notice">Τεχνικό πρωτότυπο με συνθετικά δεδομένα. Εκκρεμεί η κλινική επικύρωση. Δεν προορίζεται για διάγνωση ή περίθαλψη ασθενών.</p>
+
+<figure><img src="img/helios.png" alt="Δύο συνθετικές αξονικές τομογραφίες στο HeliosRad" loading="eager"><figcaption>Σύγκριση συνθετικών αξονικών τομογραφιών στο ελληνικό περιβάλλον.</figcaption></figure>
+<div class="body"><h2>Όταν χάνεται μια εξέταση στη διάρκεια της ανάγνωσης</h2><p>Σχεδίασα το HeliosRad με αφετηρία ένα μικρό διαγνωστικό κέντρο σε ελληνικό νησί. Ο τεχνολόγος στέλνει τις εικόνες σε ακτινολόγο που εργάζεται εξ αποστάσεως. Τι θα δει ο γιατρός αν χαθεί η σύνδεση κατά τη φόρτωση μιας παλαιότερης εξέτασης;</p>
+<h2>Τι άλλαξα</h2><p>Στην αρχική έκδοση, μια αποτυχημένη λήψη άδειαζε ολόκληρη την οθόνη. Διαχώρισα τη φόρτωση κάθε σειράς. Οι επαληθευμένες εικόνες παραμένουν ορατές και οι ελλιπείς σειρές επισημαίνονται. Η οριστικοποίηση της γνωμάτευσης παραμένει κλειδωμένη μέχρι να φτάσουν οι απαιτούμενες εικόνες. Η αλλαγή χρήστη καθαρίζει την προσωρινή μνήμη.</p>
+<h2>Διακοπή 90 δευτερολέπτων</h2><p>Δημιούργησα έναν προσομοιωτή βάρδιας με συνθετικές εξετάσεις DICOM και προσομοίωση νοσοκομειακού συστήματος. Στο επιταχυνόμενο σενάριο οκτώ ωρών διέκοψα την παροχή εικόνων για 90 πραγματικά δευτερόλεπτα. Η τρέχουσα αξονική παρέμεινε ορατή. Και τα 88 αντικείμενα που ζητήθηκαν ξανά ανήκαν στην προηγούμενη εξέταση.</p>
+<h2>Ποιος αναλαμβάνει την ευθύνη;</h2><p>Η παράδοση παραμένει σε εκκρεμότητα μέχρι να αποδεχτεί το περιστατικό ο επόμενος ακτινολόγος. Σε κρίσιμο εύρημα ο γιατρός καταγράφει ποιος έλαβε την κλήση και αν επανέλαβε τα βασικά στοιχεία. Η τεχνική επιβεβαίωση HL7 από μόνη της δεν κλείνει την εκκρεμότητα.</p>
+</div>
+<div class="actions"><a class="btn primary" href="https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md">Μελέτη στο GitHub <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</article>
+</main>
+<footer class="wrap">
+<section class="block contact" id="contact">
+<h2>Επικοινωνία</h2>
+<a class="email" href="mailto:vandettamachine@gmail.com">vandettamachine@gmail.com</a>
+<p>Για θέματα ιατρικού λογισμικού, ανάπτυξης backend ή εκσυγχρονισμού παλαιών συστημάτων, προτιμώ το email.</p>
+</section>
+<div class="foot"><span>© Gennady Prigodsky</span><nav aria-label="Κοινωνικά δίκτυα"><a href="https://github.com/OneDeadMachine-Dev">GitHub</a><a href="https://www.facebook.com/gena.prigodskij">Facebook</a><a href="https://vk.ru/onedeadmachine">VK</a><a href="https://www.youtube.com/@onedeadmachine">YouTube</a><a href="https://www.instagram.com/lath.aris/">Instagram</a></nav></div>
+</footer></body></html>
