@@ -4,7 +4,7 @@ I’m **Gennady Prigodsky**, a software developer based in Belarus. I’ve spent
 
 I build software for medical imaging and hospital reporting. Outside work, I make multiplayer games and port old favourites to modern hardware. I’m learning Greek and planning a move to Greece.
 
-**[Email me](mailto:vandettamachine@gmail.com)** · **[HeliosRad case study](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/HeliosRad.md)** · [Play Amberwild](https://carnivorusmp.space/) · [Play Evolution](https://evolution-game.ru/) · [Devlogs on YouTube](https://www.youtube.com/@onedeadmachine)
+**[Portfolio](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/README.md)** · **[Ελληνικά](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/el.md)** · [Email me](mailto:vandettamachine@gmail.com) · [Play Amberwild](https://carnivorusmp.space/) · [Play Evolution](https://evolution-game.ru/)
 
 ## Medical software
 
@@ -18,7 +18,7 @@ In a simulated shift, I cut the image feed for **90 seconds**. The current CT st
 
 `TypeScript` `React` `Node.js` `PostgreSQL` `DICOMweb` `HL7 FHIR`
 
-### MODEL · Hospital statistics
+### [MODEL · Hospital statistics](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/README.md#model)
 
 I reverse-engineered the calculation rules of a DOS reporting program to build an offline desktop replacement. MODEL imports historical DBF files and lets staff review conflicting records while preserving the original values.
 
