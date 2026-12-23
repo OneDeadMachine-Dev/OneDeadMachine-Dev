@@ -1,0 +1,30 @@
+name: HeliosRad Lab
+on:
+  push:
+    paths: ['docs/heliosrad-lab/**', '.github/workflows/heliosrad-lab.yml']
+  pull_request:
+    paths: ['docs/heliosrad-lab/**', '.github/workflows/heliosrad-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: docs/heliosrad-lab
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test series.test.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pydicom==3.0.1
+      - run: python generate.py
+      - run: git diff --exit-code -- fixtures/
