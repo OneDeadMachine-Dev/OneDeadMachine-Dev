@@ -8,7 +8,7 @@ I’m based in Belarus, learning Greek and planning a move to Greece. Outside he
 
 [HeliosRad](#heliosrad) · [MODEL](#model) · [Amberwild](#amberwild) · [Evolution](#evolution-code-of-life)
 
-![Sunset over the Aegean](../docs/img/aegean.png)
+[![Pixel art of a developer’s desk overlooking the Aegean](../assets/workspace.png)](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/)
 
 ## HeliosRad
 
@@ -66,9 +66,9 @@ Suppose a department’s archived score is 82 and a new calculation gives 83. I 
 
 [Play Amberwild](https://carnivorusmp.space/) · [VK community](https://vk.ru/amberwild)
 
-![A beetle lights its way through a cave](../docs/img/amber.webp)
+![The Amberwild menu over a beetle colony with glowing resin pipes](../docs/img/amber-menu.webp)
 
-*An underground expedition in Amberwild.*
+*Amberwild · Closed test 0.11.16* · [Screenshots](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/amberwild.html#screenshots)
 
 ### A world the players can change
 
@@ -86,9 +86,9 @@ I build the Unity client and the authoritative multiplayer server in TypeScript.
 
 [Game website](https://evolution-game.ru/) · [Play on VK](https://vk.ru/app54640687) · [VK community](https://vk.ru/code_of_life_game)
 
-![Organisms in the Lake of Life](../docs/img/evolution.webp)
+![Organisms swimming between rock ledges in the Lake of Life](../docs/img/evo-living-lake.webp)
 
-*The Lake of Life in the browser game.*
+*Godot client · Local test session* · [Screenshots](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/evolution.html#screenshots)
 
 ### From a single cell
 

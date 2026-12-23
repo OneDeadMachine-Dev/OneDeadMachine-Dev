@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Evolution: Code of Life · Gennady Prigodsky</title>
+<link rel="canonical" href="https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/evolution.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/evolution.html">
+<meta property="og:title" content="Evolution: Code of Life · Gennady Prigodsky">
+<meta property="og:description" content="Start as a microbe, develop new organs and compete for survival in a lake.">
+<meta property="og:image" content="https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/img/portfolio.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pixel art of a developer’s desk overlooking the Aegean">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Start as a microbe, develop new organs and compete for survival in a lake.">
 <meta name="theme-color" content="#08182c">
 <link rel="icon" href="img/mark.svg" type="image/svg+xml">
@@ -27,7 +37,21 @@
 <div class="tags"><span>Godot</span><span>.NET</span><span>WebSocket</span><span>PostgreSQL</span></div>
 <p class="notice">The game and community pages are in Russian.</p>
 <div class="actions"><a class="btn primary" href="https://evolution-game.ru/">Game website <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="btn" href="https://vk.ru/app54640687">Play on VK <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="btn" href="https://vk.ru/code_of_life_game">VK community <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
-<figure><img src="img/evolution.webp" alt="Organisms in the Lake of Life" loading="eager"><figcaption>The Lake of Life in the browser game.</figcaption></figure>
+<figure class="gallery" id="screenshots">
+<a class="stage" href="img/evo-living-lake.webp"><img src="img/evo-living-lake.webp" alt="Organisms swimming between rock ledges in the Lake of Life"></a>
+<div class="strip" style="--count:6">
+<a href="img/evo-living-lake.webp" title="The Lake of Life" data-source="Godot client · Local test session" aria-current="true"><img src="img/evo-living-lake.webp" alt="Organisms swimming between rock ledges in the Lake of Life"></a>
+<a href="img/evo-membrane.webp" title="Cell membrane puzzle" data-source="In-game screenshot · QA build"><img src="img/evo-membrane.webp" alt="Rotating vessels to connect the nucleus and mitochondrion"></a>
+<a href="img/evo-skills.webp" title="Skills and systems" data-source="In-game screenshot · QA build"><img src="img/evo-skills.webp" alt="Skill icons with adaptation percentages"></a>
+<a href="img/evo-dash.webp" title="Dash in the lake" data-source="In-game screenshot · QA build"><img src="img/evo-dash.webp" alt="Organism dashing through a current in the lake"></a>
+<a href="img/evo-dry-land.webp" title="Dead Land" data-source="Godot client · Local test session"><img src="img/evo-dry-land.webp" alt="Organisms in a rocky desert canyon"></a>
+<a href="img/evo-phone.webp" title="Mobile layout preview" data-source="Godot client · Local test session"><img src="img/evo-phone.webp" alt="Landscape phone layout with touch controls"></a>
+</div>
+<figcaption aria-live="polite"><span class="caption">The Lake of Life</span>
+<a href="img/evo-living-lake.webp">Full size <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<span class="source">Godot client · Local test session</span></figcaption>
+</figure>
+<script src="gallery.js" defer></script>
 <div class="body"><h2>From a single cell</h2><p>Players start as microbes in a shared lake. They gather resources, grow organs and adapt to other organisms. I’m rebuilding a multiplayer game that people remember from the Flash era.</p>
 <h2>Making the rules consistent</h2><p>I work on the Godot client and a .NET server. The server resolves combat and stores character progress in PostgreSQL. Players can use a linked account to return to the same character from the web or VK.</p>
 </div>

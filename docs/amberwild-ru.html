@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amberwild · Геннадий Пригодский</title>
+<link rel="canonical" href="https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/amberwild-ru.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/amberwild-ru.html">
+<meta property="og:title" content="Amberwild · Геннадий Пригодский">
+<meta property="og:description" content="Станьте жуком, прокладывайте подземные ходы и стройте колонию вместе с друзьями.">
+<meta property="og:image" content="https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/img/portfolio.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Рабочий стол разработчика с видом на Эгейское море">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Станьте жуком, прокладывайте подземные ходы и стройте колонию вместе с друзьями.">
 <meta name="theme-color" content="#08182c">
 <link rel="icon" href="img/mark.svg" type="image/svg+xml">
@@ -27,7 +37,20 @@
 <div class="tags"><span>Unity</span><span>C#</span><span>TypeScript</span><span>Socket.IO</span><span>PostgreSQL</span></div>
 <p class="notice">Игра и сообщество доступны на русском языке.</p>
 <div class="actions"><a class="btn primary" href="https://carnivorusmp.space/">Играть в Amberwild <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="btn" href="https://vk.ru/amberwild">Сообщество ВКонтакте <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
-<figure><img src="img/amber.webp" alt="Жук освещает себе путь в пещере" loading="eager"><figcaption>Подземная экспедиция в Amberwild.</figcaption></figure>
+<figure class="gallery" id="screenshots">
+<a class="stage" href="img/amber-menu.webp"><img src="img/amber-menu.webp" alt="Главное меню Amberwild на фоне колонии с сетью смоляных труб"></a>
+<div class="strip" style="--count:5">
+<a href="img/amber-menu.webp" title="Колония и главное меню" data-source="Amberwild · Закрытый тест 0.11.16" aria-current="true"><img src="img/amber-menu.webp" alt="Главное меню Amberwild на фоне колонии с сетью смоляных труб"></a>
+<a href="img/amber-wild.webp" title="Ширь · Дикие пещеры" data-source="Amberwild · Закрытый тест 0.11.16"><img src="img/amber-wild.webp" alt="Жук исследует пещеру со светящимися растениями"></a>
+<a href="img/amber-build.webp" title="Строительство · Каменная кладка" data-source="Amberwild · Закрытый тест 0.11.16"><img src="img/amber-build.webp" alt="Размещение каменных блоков в пещере"></a>
+<a href="img/amber-volcano.webp" title="Событие «Малый вулкан»" data-source="Amberwild · Закрытый тест 0.11.16"><img src="img/amber-volcano.webp" alt="Обратный отсчёт и метка вулкана на мини-карте"></a>
+<a href="img/amber-craft.webp" title="Ремесло · Жвальня" data-source="Amberwild · Закрытый тест 0.11.16"><img src="img/amber-craft.webp" alt="Список рецептов и чертёж Жвальни"></a>
+</div>
+<figcaption aria-live="polite"><span class="caption">Колония и главное меню</span>
+<a href="img/amber-menu.webp">В полном размере <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<span class="source">Amberwild · Закрытый тест 0.11.16</span></figcaption>
+</figure>
+<script src="gallery.js" defer></script>
 <div class="body"><h2>Как игроки меняют мир</h2><p>В Amberwild игроки роют тоннели, собирают янтарную смолу и вместе строят колонию. Ход, который проложил один жук, сразу становится дорогой для остальных.</p>
 <h2>Как синхронизировать колонию</h2><p>Я разрабатываю клиент на Unity и сервер на TypeScript. Сервер проверяет, может ли игрок дотянуться до выбранной клетки, и применяет изменения к общему миру. У каждой команды есть идентификатор. Если клиент повторно отправит команду после сбоя связи, игрок получит награду только один раз.</p>
 </div>

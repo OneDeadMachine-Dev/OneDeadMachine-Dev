@@ -8,7 +8,7 @@
 
 [HeliosRad](#heliosrad) · [MODEL](#model) · [Amberwild](#amberwild) · [Evolution](#evolution-code-of-life)
 
-![Ηλιοβασίλεμα στο Αιγαίο](../docs/img/aegean.png)
+[![Γραφείο προγραμματιστή με θέα στο Αιγαίο](../assets/workspace.png)](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/index-el.html)
 
 ## HeliosRad
 
@@ -66,9 +66,9 @@
 
 [Παίξε Amberwild](https://carnivorusmp.space/) · [Κοινότητα VK](https://vk.ru/amberwild)
 
-![Ένα σκαθάρι φωτίζει το πέρασμα σε μια σπηλιά](../docs/img/amber.webp)
+![Το μενού του Amberwild πάνω από την αποικία με τους φωτεινούς αγωγούς ρητίνης](../docs/img/amber-menu.webp)
 
-*Υπόγεια εξερεύνηση στο Amberwild.*
+*Amberwild · Κλειστή δοκιμή 0.11.16* · [Στιγμιότυπα](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/amberwild-el.html#screenshots)
 
 ### Ένας κόσμος που αλλάζει με τους παίκτες
 
@@ -86,9 +86,9 @@
 
 [Ιστότοπος παιχνιδιού](https://evolution-game.ru/) · [Παίξε στο VK](https://vk.ru/app54640687) · [Κοινότητα VK](https://vk.ru/code_of_life_game)
 
-![Οργανισμοί στη Λίμνη της Ζωής](../docs/img/evolution.webp)
+![Οργανισμοί ανάμεσα στους βράχους της Λίμνης της Ζωής](../docs/img/evo-living-lake.webp)
 
-*Η Λίμνη της Ζωής στο παιχνίδι.*
+*Godot · Τοπική δοκιμή* · [Στιγμιότυπα](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/evolution-el.html#screenshots)
 
 ### Από ένα κύτταρο
 

@@ -10,7 +10,7 @@
 
 [HeliosRad](#heliosrad) · [MODEL](#model) · [Amberwild](#amberwild) · [Эволюция](#эволюция-код-жизни)
 
-![Закат над Эгейским морем](../docs/img/aegean.png)
+[![Рабочий стол разработчика с видом на Эгейское море](../assets/workspace.png)](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/index-ru.html)
 
 ## HeliosRad
 
@@ -68,9 +68,9 @@
 
 [Играть в Amberwild](https://carnivorusmp.space/) · [Сообщество ВКонтакте](https://vk.ru/amberwild)
 
-![Жук освещает себе путь в пещере](../docs/img/amber.webp)
+![Главное меню Amberwild на фоне колонии с сетью смоляных труб](../docs/img/amber-menu.webp)
 
-*Подземная экспедиция в Amberwild.*
+*Amberwild · Закрытый тест 0.11.16* · [Галерея](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/amberwild-ru.html#screenshots)
 
 ### Как игроки меняют мир
 
@@ -88,9 +88,9 @@
 
 [Сайт игры](https://evolution-game.ru/) · [Играть ВКонтакте](https://vk.ru/app54640687) · [Сообщество ВКонтакте](https://vk.ru/code_of_life_game)
 
-![Обитатели Озера жизни](../docs/img/evolution.webp)
+![Обитатели Озера жизни между подводными скалами](../docs/img/evo-living-lake.webp)
 
-*Озеро жизни в браузерной версии игры.*
+*Клиент на Godot · Локальный тест* · [Галерея](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/evolution-ru.html#screenshots)
 
 ### От одной клетки
 
