@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HeliosRad Lab · Synthetic DICOM viewer</title>
+<meta name="description" content="Explore a synthetic DICOM series. Simulate a dropped connection, reject corrupted data and recover only missing frames.">
+<link rel="icon" href="../img/mark.svg">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="lab.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="wrap nav">
+<a id="back" href="../index.html" class="brand"><img src="../img/mark.svg" alt="" width="37" height="37">OneDeadMachine</a>
+<nav class="lang" aria-label="Language"><a href="?lang=en" lang="en">EN</a><a href="?lang=el" lang="el">ΕΛ</a><a href="?lang=ru" lang="ru">RU</a></nav>
+</header>
+<main class="wrap">
+<div class="meta" data-key="meta">Open engineering demo</div>
+<h1>HeliosRad <i>Lab</i></h1>
+<p class="sub" data-key="purpose">What stays visible when a DICOM transfer fails?</p>
+<div class="workbench">
+<section class="viewer">
+<div class="row"><strong data-key="series">Contrast phantom</strong><span id="position">— / 12</span></div>
+<canvas width="256" height="256" role="img" aria-label="Geometric DICOM phantom"></canvas>
+<div id="frames"></div>
+<div class="row"><span data-key="select">Select a verified frame</span><a id="file" hidden download>↓ DICOM</a></div>
+</section>
+<section class="control">
+<h2 data-key="experiment">Transfer simulator</h2>
+<p data-key="explain">Run a test on frame 5. Resume the series and watch the request counter.</p>
+<div class="stats">
+<div><strong id="valid">0 / 12</strong><span data-key="verified">Verified</span></div>
+<div><strong id="requests">0</strong><span data-key="requestsLabel">Requests</span></div>
+<div><strong id="missing">12</strong><span data-key="missingLabel">Missing</span></div>
+</div>
+<div class="tests">
+<button id="outage" data-key="outage" disabled>Cut connection</button>
+<button id="corrupt" data-key="corrupt" disabled>Corrupt frame</button>
+</div>
+<p id="status" role="status" aria-live="polite">…</p>
+<button id="recover" class="primary" disabled data-key="recover">Retry missing frames</button>
+</section>
+</div>
+<div class="row note">
+<p data-key="notice">Synthetic test images only. Not for clinical use.</p>
+<a data-key="source" href="https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/tree/main/docs/heliosrad-lab">Source and tests</a>
+</div>
+<noscript>Enable JavaScript to run the interactive tests.</noscript>
+</main>
+</body>
+</html>

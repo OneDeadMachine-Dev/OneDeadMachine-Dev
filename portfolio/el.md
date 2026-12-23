@@ -12,6 +12,10 @@
 
 ## HeliosRad
 
+**[Δοκίμασε το HeliosRad Lab](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/heliosrad-lab/?lang=el)** · [Κώδικας και δοκιμές](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/tree/main/docs/heliosrad-lab)
+
+Διέκοψε τη μεταφορά συνθετικών εικόνων DICOM και δες ποιες εικόνες ζητά ξανά η εφαρμογή.
+
 **Ιατρική απεικόνιση · Πρωτότυπο** · `TypeScript` `React` `Node.js` `PostgreSQL` `DICOMweb` `FHIR`
 
 > Τεχνικό πρωτότυπο με συνθετικά δεδομένα. Εκκρεμεί η κλινική επικύρωση. Δεν προορίζεται για διάγνωση ή περίθαλψη ασθενών.
@@ -60,7 +64,7 @@
 
 ## Amberwild
 
-**Συνεργατική εξερεύνηση** · `Unity` `C#` `TypeScript` `Socket.IO` `PostgreSQL`
+**Συνεργατική εξερεύνηση** · `Unity` `C#` `TypeScript` `Node.js` `Socket.IO` `PostgreSQL`
 
 > Το παιχνίδι και η κοινότητα είναι στα ρωσικά.
 
@@ -76,7 +80,7 @@
 
 ### Συγχρονισμός της αποικίας
 
-Αναπτύσσω την εφαρμογή σε Unity και τον διακομιστή σε TypeScript. Ο διακομιστής ελέγχει αν ο παίκτης φτάνει στο συγκεκριμένο σημείο και ενημερώνει τον κοινό κόσμο. Το αναγνωριστικό κάθε εντολής αποτρέπει τη διπλή απονομή της ίδιας ανταμοιβής σε περίπτωση επανάληψης.
+Αναπτύσσω την εφαρμογή σε Unity με C# και τον διακομιστή σε TypeScript με Node.js. Ο διακομιστής ελέγχει αν ο παίκτης φτάνει στο συγκεκριμένο σημείο και ενημερώνει τον κοινό κόσμο. Το αναγνωριστικό κάθε εντολής αποτρέπει τη διπλή απονομή της ίδιας ανταμοιβής σε περίπτωση επανάληψης.
 
 ## Evolution: Code of Life
 
@@ -110,4 +114,11 @@
 
 [onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)
 
-[GitHub](https://github.com/OneDeadMachine-Dev) · [Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [YouTube](https://www.youtube.com/@onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)
+[GitHub](https://github.com/OneDeadMachine-Dev) · [YouTube](https://www.youtube.com/@onedeadmachine)
+
+<details>
+<summary>Προσωπικά προφίλ</summary>
+
+[Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)
+
+</details>

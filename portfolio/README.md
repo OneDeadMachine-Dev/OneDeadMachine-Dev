@@ -12,6 +12,10 @@ I’m based in Belarus, learning Greek and planning a move to Greece. Outside he
 
 ## HeliosRad
 
+**[Try HeliosRad Lab](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/heliosrad-lab/?lang=en)** · [Source and tests](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/tree/main/docs/heliosrad-lab)
+
+Interrupt a synthetic DICOM transfer and see which images the viewer requests again.
+
 **Medical imaging · Prototype** · `TypeScript` `React` `Node.js` `PostgreSQL` `DICOMweb` `FHIR`
 
 > Engineering prototype using synthetic data. Clinical validation is pending. Do not use for diagnosis or patient care.
@@ -60,7 +64,7 @@ Suppose a department’s archived score is 82 and a new calculation gives 83. I 
 
 ## Amberwild
 
-**Co-op sandbox** · `Unity` `C#` `TypeScript` `Socket.IO` `PostgreSQL`
+**Co-op sandbox** · `Unity` `C#` `TypeScript` `Node.js` `Socket.IO` `PostgreSQL`
 
 > The game and community pages are in Russian.
 
@@ -76,7 +80,7 @@ In Amberwild, players dig tunnels, gather amber resin and build a colony togethe
 
 ### Keeping the colony in sync
 
-I build the Unity client and the authoritative multiplayer server in TypeScript. The server checks whether the player can reach a tile and applies changes to the shared world. Command identifiers prevent a retried action from granting the same reward twice.
+I build the Unity client in C# and the authoritative multiplayer server in TypeScript on Node.js. The server checks whether the player can reach a tile and applies changes to the shared world. Command identifiers prevent a retried action from granting the same reward twice.
 
 ## Evolution: Code of Life
 
@@ -110,4 +114,11 @@ I work on the Godot client and a .NET server. The server resolves combat and sto
 
 [onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)
 
-[GitHub](https://github.com/OneDeadMachine-Dev) · [Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [YouTube](https://www.youtube.com/@onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)
+[GitHub](https://github.com/OneDeadMachine-Dev) · [YouTube](https://www.youtube.com/@onedeadmachine)
+
+<details>
+<summary>Personal profiles</summary>
+
+[Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)
+
+</details>

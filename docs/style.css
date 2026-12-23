@@ -143,3 +143,12 @@ figcaption{font-size:14px;color:var(--dim);margin-top:10px}
 .gallery .stage{aspect-ratio:16/9}
 .gallery .stage img{height:100%;object-fit:contain}
 @media(max-width:620px){.gallery .strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.foot details summary{cursor:pointer}
+.foot summary:hover,.foot summary:focus-visible{color:var(--mint)}
+.foot details div{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.lab-link{display:flex;gap:18px;align-items:center;justify-content:space-between;margin-top:24px;padding:22px 26px;border-radius:14px;border:1px solid #2b545e;background:#0d2436}
+.lab-link .out{font-size:20px}
+.lab-link .out:hover{text-decoration:underline}
+.lab-link p{color:var(--dim);margin-top:6px;max-width:680px}
+.lab-link .btn{flex-shrink:0}
+@media(max-width:800px){.lab-link{padding:20px;align-items:start;flex-direction:column}}

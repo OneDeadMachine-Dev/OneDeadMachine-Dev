@@ -14,6 +14,10 @@
 
 ## HeliosRad
 
+**[Открыть HeliosRad Lab](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/heliosrad-lab/?lang=ru)** · [Код и тесты](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/tree/main/docs/heliosrad-lab)
+
+Прерви загрузку синтетической серии DICOM и посмотри, какие кадры программа запросит повторно.
+
 **Медицинская визуализация · Прототип** · `TypeScript` `React` `Node.js` `PostgreSQL` `DICOMweb` `FHIR`
 
 > Инженерный прототип. Все исследования на стенде синтетические. Клиническая валидация ещё не проведена. Программа не предназначена для диагностики и лечения пациентов.
@@ -62,7 +66,7 @@
 
 ## Amberwild
 
-**Кооперативная песочница** · `Unity` `C#` `TypeScript` `Socket.IO` `PostgreSQL`
+**Кооперативная песочница** · `Unity` `C#` `TypeScript` `Node.js` `Socket.IO` `PostgreSQL`
 
 > Игра и сообщество доступны на русском языке.
 
@@ -78,7 +82,7 @@
 
 ### Как синхронизировать колонию
 
-Я разрабатываю клиент на Unity и сервер на TypeScript. Сервер проверяет, может ли игрок дотянуться до выбранной клетки, и применяет изменения к общему миру. У каждой команды есть идентификатор. Если клиент повторно отправит команду после сбоя связи, игрок получит награду только один раз.
+Я пишу клиент на C# в Unity и сервер на TypeScript под Node.js. Сервер проверяет, может ли игрок дотянуться до выбранной клетки, и применяет изменения к общему миру. У каждой команды есть идентификатор. Если клиент повторно отправит команду после сбоя связи, игрок получит награду только один раз.
 
 ## Эволюция: Код жизни
 
@@ -112,4 +116,11 @@
 
 [onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)
 
-[GitHub](https://github.com/OneDeadMachine-Dev) · [Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [YouTube](https://www.youtube.com/@onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)
+[GitHub](https://github.com/OneDeadMachine-Dev) · [YouTube](https://www.youtube.com/@onedeadmachine)
+
+<details>
+<summary>Личные соцсети</summary>
+
+[Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)
+
+</details>

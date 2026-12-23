@@ -1,0 +1,110 @@
+[
+  {
+    "file": "frame-01.dcm",
+    "number": 1,
+    "uid": "2.25.250037090855011365387345299566726291325",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "d49f5dd4d1cd5da6944b4c0b23139dff0d56536f2e1fc752bae8f8d25585fc46"
+  },
+  {
+    "file": "frame-02.dcm",
+    "number": 2,
+    "uid": "2.25.124914792859096888495798187324399337852",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "04490141bb93e533fd29497c219ca0ea4d1bc86dcdb9bedbd8b62f36da4ec21e"
+  },
+  {
+    "file": "frame-03.dcm",
+    "number": 3,
+    "uid": "2.25.246862807087349122557826341420929141748",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "5424b2bc4fef857733350e4ee24f20e531c662c9360b813b7f6411adf372ba2f"
+  },
+  {
+    "file": "frame-04.dcm",
+    "number": 4,
+    "uid": "2.25.179433136682856420513784384273808057877",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "7380f6e0b2eeeb58b8f3eaeb9ea9a953e95a55cd46d54c5515ca0e46b7b10982"
+  },
+  {
+    "file": "frame-05.dcm",
+    "number": 5,
+    "uid": "2.25.27588388641154729250420412959341215619",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "448f3b6c62f64ca373e54886393d006b15db9bb4b91ee282ba8b966791d5800d"
+  },
+  {
+    "file": "frame-06.dcm",
+    "number": 6,
+    "uid": "2.25.204523478453543797223617871337732927298",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "704572236c03877b08e9f260b7daef55839b7e1779716990e084ca29456f69ba"
+  },
+  {
+    "file": "frame-07.dcm",
+    "number": 7,
+    "uid": "2.25.254322074720858212310490381840890667357",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "2eff0f9ddf72bdb0b288c69afd51bb91795117526b97863a0f30d2d3a3c57ca7"
+  },
+  {
+    "file": "frame-08.dcm",
+    "number": 8,
+    "uid": "2.25.330157947888154640232844539946553880726",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "9f77fe8f62eeef56c600f9c1882536dd2fa317689e0a4d368fa9ae04d07a516d"
+  },
+  {
+    "file": "frame-09.dcm",
+    "number": 9,
+    "uid": "2.25.92001776352211944873447555489778872752",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "65d4b6493ae4e0b854fc3879d7640f5b5bc34ff79f36149a44586b51ccdd1c75"
+  },
+  {
+    "file": "frame-10.dcm",
+    "number": 10,
+    "uid": "2.25.148103463291846363422684320016510379156",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "2e10b0191864774990bf048bb92f267d1bb0059df65ffabf01c582c4f8e2a74f"
+  },
+  {
+    "file": "frame-11.dcm",
+    "number": 11,
+    "uid": "2.25.58558175276822157841395470332191261845",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "327fa0134b80d22bbe1cc5d375006f3ae79b0c9270209bb9b6ba777d8bf1a59b"
+  },
+  {
+    "file": "frame-12.dcm",
+    "number": 12,
+    "uid": "2.25.280510757392962351740461708383133805910",
+    "width": 256,
+    "height": 256,
+    "offset": 882,
+    "sha256": "1f7b7ccbb76d47226cfe0ba5eb0615269046e9ee6ed7c830571e3da3b44ec834"
+  }
+]

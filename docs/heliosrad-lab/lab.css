@@ -1,0 +1,37 @@
+main.wrap{max-width:1040px;padding:26px 0}
+h1{font-size:clamp(40px,6vw,76px);margin:12px 0}
+h2{font-size:clamp(23px,2.5vw,30px)}
+.sub{font-size:clamp(16px,2vw,21px)}
+p,.row,.stats span{color:var(--dim)}
+.lang{gap:1px;border:0;padding:0}
+.lang [aria-current]{background:#173449;color:var(--mint)}
+.row,.stats,.tests{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.row{font-size:14px}
+.row a,.stats strong{color:var(--mint)}
+.workbench{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px 0 20px}
+section{min-width:0;padding:clamp(16px,2.1vw,30px);border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+.viewer{background:#050f1c}
+.viewer .row{font-variant-numeric:tabular-nums;min-height:24px}
+canvas{display:block;width:min(100%,300px);margin:10px auto;background:#000;border-radius:10px}
+#frames{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:14px 0}
+button{color:var(--fg);font:600 14px/1.35 Inter,sans-serif;border:1px solid #456580;background:#162e47;padding:13px 9px;border-radius:8px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--mint)}
+button:disabled{cursor:default;opacity:.5}
+button:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+#frames button{padding:8px 0;min-width:0;border-radius:5px;font-size:13px}
+#frames button:not(:disabled){background:#135052;border-color:#398980}
+#frames button[aria-current]{background:var(--mint);color:#061a2b}
+#frames button.failed{opacity:1;color:var(--gold);border-color:var(--gold)}
+.control{display:flex;flex-direction:column;gap:17px}
+.control p{font-size:15px}
+.stats{border-block:1px solid var(--line);padding:12px 0}
+.stats strong,.stats span{display:block}
+.stats strong{font-size:24px;line-height:1.35}
+.stats span{font-size:13px}
+.tests button{flex:1 1 126px;min-height:60px}
+#status{color:var(--gold);min-height:3.3em}
+#status[data-state=complete]{color:var(--mint)}
+.primary{margin-top:auto}
+.note{gap:16px;padding-bottom:28px}
+@media(max-width:860px){.workbench{grid-template-columns:1fr}main.wrap{max-width:590px;padding-top:12px}canvas{width:min(70%,250px)}}
+@media(max-width:520px){#frames{grid-template-columns:repeat(6,1fr)}.stats span{font-size:11px}.stats strong{font-size:20px}.control{gap:13px}.workbench{margin-top:18px}.tests button{flex-basis:116px}}

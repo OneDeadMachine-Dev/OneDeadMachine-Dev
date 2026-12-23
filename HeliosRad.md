@@ -8,6 +8,10 @@ I designed HeliosRad for a scenario I’d like to test with small imaging centre
 
 The source is private. This is an engineering prototype tested on synthetic studies. It has not been clinically validated and is not intended for patient care.
 
+**[Try HeliosRad Lab](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/heliosrad-lab/)** · [Source and tests](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/tree/main/docs/heliosrad-lab)
+
+The lab is a standalone example of transfer recovery using a geometric phantom. It contains no private workstation code.
+
 ## Keeping the current scan visible
 
 In an early version, one failed download could clear all the series the viewer had already loaded. A doctor who lost access to a previous scan could also lose sight of the current one.

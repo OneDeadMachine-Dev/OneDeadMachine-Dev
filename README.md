@@ -18,6 +18,12 @@ In a simulated shift, I cut the image feed for **90 seconds**. The current CT st
 
 `TypeScript` `React` `Node.js` `PostgreSQL` `DICOMweb` `HL7 FHIR`
 
+### [HeliosRad Lab](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/heliosrad-lab/) · Public demo
+
+Interrupt a synthetic DICOM transfer or flip a bit in one image. Watch the viewer keep verified frames on screen and request only the missing ones.
+
+**[Run the demo](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/heliosrad-lab/)** · [Source and tests](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/tree/main/docs/heliosrad-lab) · [Generate the sample series](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/docs/heliosrad-lab/generate.py)
+
 ### [MODEL · Hospital statistics](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/blob/main/portfolio/README.md#model)
 
 I reverse-engineered the calculation rules of a DOS reporting program to build an offline desktop replacement. MODEL imports historical DBF files and lets staff review conflicting records while preserving the original values.
@@ -30,7 +36,9 @@ I reverse-engineered the calculation rules of a DOS reporting program to build a
 
 ### Amberwild
 
-In this co-op sandbox, you play as a beetle digging tunnels and building a colony with other players. I build the Unity client and the Node.js server that keeps the underground world in sync.
+In this co-op sandbox, you play as a beetle digging tunnels and building a colony with other players. I build the Unity client in C# and the multiplayer server in TypeScript on Node.js. Socket.IO keeps players in sync and PostgreSQL stores colony progress.
+
+`Unity` `C#` `TypeScript` `Node.js` `Socket.IO` `PostgreSQL`
 
 **[Play in browser](https://carnivorusmp.space/)** · [Screenshots](https://onedeadmachine-dev.github.io/OneDeadMachine-Dev/amberwild.html#screenshots) · [VK community](https://vk.ru/amberwild)
 
@@ -48,6 +56,7 @@ My sister and I grew up playing the original Battle Tanks. I wanted us to be abl
 
 | Project | What to look at | Built with |
 | --- | --- | --- |
+| [HeliosRad Lab](https://github.com/OneDeadMachine-Dev/OneDeadMachine-Dev/tree/main/docs/heliosrad-lab) | SHA-256 checks and retries for synthetic DICOM images | JavaScript, Python, pydicom |
 | [Battle Tanks Remastered](https://github.com/OneDeadMachine-Dev/btanks-remastered/blob/main/README.en.md) | Modern rendering and a WebAssembly port of a classic 2D game | C, SDL3, WebGL |
 | [W-Fix](https://github.com/OneDeadMachine-Dev/W-FIX/blob/main/README.en.md) | Portable diagnostics and repair for Windows printers | C#, .NET, WPF |
 | [ADloader](https://github.com/OneDeadMachine-Dev/ADloader/blob/master/README.en.md) | Preflight checks and logging for joining PCs to Active Directory | C#, .NET, WPF |
@@ -59,4 +68,11 @@ My sister and I grew up playing the original Battle Tanks. I wanted us to be abl
 
 I’d love to hear from teams working on **medical imaging, hospital software or legacy system migration**. The best way to reach me is **[onedeadmachine@gmail.com](mailto:onedeadmachine@gmail.com)**.
 
-[Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [YouTube](https://www.youtube.com/@onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)
+[YouTube](https://www.youtube.com/@onedeadmachine)
+
+<details>
+<summary>Personal profiles</summary>
+
+[Facebook](https://www.facebook.com/gena.prigodskij) · [VK](https://vk.ru/onedeadmachine) · [Instagram](https://www.instagram.com/lath.aris/)
+
+</details>
